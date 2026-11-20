@@ -1,0 +1,1 @@
+In Module 2, I proposed that I would design a website for children to document their toy collection and memories associated with each toy. I plan to create this site for the culminating activity.
